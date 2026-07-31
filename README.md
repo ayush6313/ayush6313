@@ -40,10 +40,9 @@
 
 | Category | Tools & Skills |
 |--------|-------------------------------|
-| **Languages** | Java · Python · SQL |
-| **Frontend** | HTML5 · CSS3 (Flexbox) · React.js |
+| **Languages** | C/C++ · Python · SQL |
+| **Frontend** | HTML5 · React.js |
 | **Backend & Databases** | Node.js · DBMS Architecture |
-| **Security & Networking** | Penetration Testing Fundamentals (Nmap, Hydra) · Network Theory |
 | **Tools & OS** | Git · GitHub · VS Code · Linux / Windows |
 | **Soft Skills** | Problem-Solving · Leadership · Team Collaboration |
 
@@ -64,7 +63,6 @@
 
 ## 💼 Leadership & Affiliations
 
-### 🌐 **Web Hosting Lead (Candidate) & Community Member** *March 2026 – Present* - Exploring and managing scalable web hosting architectures.
 - Active contributor to the **KIIT Coding Club**, collaborating on technical assignments involving digital logic and algorithmic solutions.
 - Core member associated with **KDEVS**, designing cohesive web elements and contributing to community-driven software initiatives.
 
@@ -82,27 +80,6 @@
 - 🤝 **Collaboration:** Cooperative team player who values clean, documented code.  
 
 ---
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![Stats](https://github-readme-stats-godkingjay.vercel.app/api?username=ayush6313&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
-
-![Languages](https://github-readme-stats-godkingjay.vercel.app/api/top-langs/?username=ayush6313&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Permanent+Marker&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=✨+Building+software+with+purpose+✨;🚀+Clean+code%2C+secure+systems;💡+Always+learning" />
-
-</div>
-
----
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
